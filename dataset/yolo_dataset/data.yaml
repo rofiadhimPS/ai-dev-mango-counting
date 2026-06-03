@@ -1,0 +1,6 @@
+path: ../dataset/yolo_dataset  # Jalur ke folder yolo_dataset utama Anda
+train: train/images            # Langsung tunjuk ke foldernya, bukan file .txt
+val: val/images                # Langsung tunjuk ke folder validasi
+
+names:
+  0: mangga
