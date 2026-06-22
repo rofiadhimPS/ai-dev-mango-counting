@@ -1,4 +1,4 @@
 images/
-detect/runs/
+training/runs/detect/runs/
 # Ignore the dataset config file (local paths)
-dataset/yolo_dataset/data.yaml
+dataset/yolo_dataset/dataset.yaml
