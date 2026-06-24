@@ -2,3 +2,5 @@ images/
 training/runs/detect/runs/
 # Ignore the dataset config file (local paths)
 dataset/yolo_dataset/dataset.yaml
+raw_video/
+infer_videos/
