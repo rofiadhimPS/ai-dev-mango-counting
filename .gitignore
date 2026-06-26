@@ -4,3 +4,4 @@ training/runs/detect/runs/
 dataset/yolo_dataset/dataset.yaml
 raw_video/
 infer_videos/
+training/runs/detect/training/runs/botsort_video/
