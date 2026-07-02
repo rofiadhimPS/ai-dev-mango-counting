@@ -7,5 +7,5 @@ infer_videos/
 training/runs/detect/training/runs/botsort_video/
 output/
 comparison/
-runs/
 training/runs/detect/val/
+training/runs/runs/
