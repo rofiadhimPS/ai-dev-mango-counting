@@ -9,3 +9,5 @@ output/
 comparison/
 training/runs/detect/val/
 training/runs/runs/
+*.mp4
+*.avi
