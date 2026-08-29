@@ -11,3 +11,6 @@ training/runs/detect/val/
 training/runs/runs/
 *.mp4
 *.avi
+img1/
+frames_result/
+video_result/
