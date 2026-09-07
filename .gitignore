@@ -14,3 +14,5 @@ training/runs/runs/
 img1/
 frames_result/
 video_result/
+.venv/
+venv/
