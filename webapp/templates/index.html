@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Perhitungan Mangga (YOLO + MR-SORT)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen">
+    <div class="container mx-auto px-4 py-8 max-w-4xl">
+        <h1 class="text-3xl font-bold text-center text-gray-800 mb-2">Sistem AI Count & Tracking Mangga</h1>
+        <p class="text-center text-gray-600 mb-8">Unggah video atau gambar untuk menghitung total objek otomatis</p>
+
+        <!-- Form Upload -->
+        <div class="bg-white p-6 rounded-lg shadow-md mb-8">
+            <form action="/process" method="post" enctype="multipart/form-data" class="flex flex-col items-center gap-4">
+                <input type="file" name="file" accept="image/*,video/*" required 
+                      class="block w-full text-sm text-gray-500 file:mr-4 file:py-2 file:px-4 file:rounded-full file:border-0 file:text-sm file:font-semibold file:bg-green-50 file:text-green-700 hover:file:bg-green-100 cursor-pointer">
+                <button type="submit" 
+                      class="w-full bg-green-600 text-white font-semibold py-2 px-4 rounded-lg hover:bg-green-700 transition duration-200">
+                    Proses dengan AI
+                </button>
+            </form>
+        </div>
+
+        <!-- Hasil Output -->
+        {% if result_file %}
+        <div class="bg-white p-6 rounded-lg shadow-md">
+            <h2 class="text-xl font-bold text-gray-800 mb-4">Hasil Analisis Tracking</h2>
+            
+            <div class="bg-green-100 border-l-4 border-green-500 text-green-700 p-4 mb-6 rounded">
+                <p class="text-lg font-bold">Total Mangga Unik Terhitung: <span class="text-2xl text-green-900">{{ total_count }}</span> buah</p>
+            </div>
+
+            <div class="flex justify-center">
+                {% if is_video %}
+                <video controls class="w-full rounded-lg shadow">
+                    <source src="{{ url_for('static', filename='results/' + result_file) }}" type="video/mp4">
+                    Browser Anda tidak mendukung pemutaran video ini.
+                </video>
+                {% else %}
+                <img src="{{ url_for('static', filename='results/' + result_file) }}" alt="Hasil" class="w-full rounded-lg shadow">
+                {% endif %}
+            </div>
+        </div>
+        {% endif %}
+    </div>
+</body>
+</html>

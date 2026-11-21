@@ -18,3 +18,5 @@ frames_result/
 video_result/
 *manggo_dataset*
 .venv/
+.venv/
+venv/
