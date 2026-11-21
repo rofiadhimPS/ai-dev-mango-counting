@@ -1,7 +1,7 @@
 images/
 training/runs/detect/runs/
 # Ignore the dataset config file (local paths)
-dataset/yolo_dataset/dataset.yaml
+dataset/
 raw_video/
 infer_videos/
 training/runs/detect/training/runs/botsort_video/
@@ -11,6 +11,10 @@ training/runs/detect/val/
 training/runs/runs/
 *.mp4
 *.avi
+*.jpg 
+
 img1/
 frames_result/
 video_result/
+*manggo_dataset*
+.venv/

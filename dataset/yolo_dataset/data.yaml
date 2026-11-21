@@ -1,7 +1,0 @@
-path: d:/adhim/Code/ai-dev-mango-counting/dataset/yolo_dataset  # Absolute path to avoid Ultralytics datasets_dir remapping
-train: train/images            # Langsung tunjuk ke foldernya, bukan file .txt
-val: val/images                # Langsung tunjuk ke folder validasi
-
-nc: 1
-names:
-  0: mangga
