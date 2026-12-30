@@ -1,0 +1,12 @@
+150 epochs completed in 0.301 hours.
+Optimizer stripped from D:\Adhim\Code\ai-dev-mango-counting\runs\detect\original-hd\960\yolo8n-2\weights\last.pt, 6.5MB
+Optimizer stripped from D:\Adhim\Code\ai-dev-mango-counting\runs\detect\original-hd\960\yolo8n-2\weights\best.pt, 6.5MB
+
+Validating D:\Adhim\Code\ai-dev-mango-counting\runs\detect\original-hd\960\yolo8n-2\weights\best.pt...
+Ultralytics 8.4.189  Python-3.10.11 torch-2.5.1+cu121 CUDA:0 (NVIDIA GeForce RTX 3070, 8192MiB)
+Model summary (fused): 73 layers, 3,132,707 parameters, 0 gradients, 8.6 GFLOPs
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 5/5 1.5it/s 3.3s1.0ss
+                   all        151       3516      0.754      0.542      0.612      0.291
+Speed: 1.9ms preprocess, 3.7ms inference, 0.0ms loss, 1.7ms postprocess per image
+Results saved to D:\Adhim\Code\ai-dev-mango-counting\runs\detect\original-hd\960\yolo8n-2
+Training selesai
