@@ -1,0 +1,41 @@
+Model   : ../runs/detect/original-hd/960/yolo8s-2/weights/best.pt
+Dataset : ../dataset/original-hd/data.yaml
+Ultralytics 8.4.189  Python-3.10.11 torch-2.5.1+cu121 CUDA:0 (NVIDIA GeForce RTX 3070, 8192MiB)
+Model summary (fused): 72 layers, 11,125,971 parameters, 0 gradients, 28.4 GFLOPs
+val: Fast image access  (ping: 0.0±0.0 ms, read: 2223.9±366.3 MB/s, size: 331.3 KB)
+val: Scanning D:\Adhim\Code\ai-dev-mango-counting\dataset\original-hd\test\labels.cache... 1144 images, 15 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 1144/1144  0.0s
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 72/72 2.4it/s 30.3s0.2ss7
+                   all       1144      23395      0.828      0.585      0.565      0.355
+Speed: 1.8ms preprocess, 5.4ms inference, 0.0ms loss, 1.3ms postprocess per image
+Saving D:\Adhim\Code\ai-dev-mango-counting\runs\detect\testing-original-hd\960\validation_yolo8s-2_results\predictions.json...
+
+Evaluating faster-coco-eval mAP...
+Evaluate annotation type *bbox*
+COCOeval_opt.evaluate() finished...
+DONE (t=0.23s).
+Accumulating evaluation results...
+COCOeval_opt.accumulate() finished...
+DONE (t=0.00s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.356
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.564
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.403
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.206
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.463
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.088
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.033
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.233
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.401
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.240
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.518
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.088
+ Average Recall     (AR) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.585
+ Average Recall     (AR) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.459
+Results saved to D:\Adhim\Code\ai-dev-mango-counting\runs\detect\testing-original-hd\960\validation_yolo8s-2_results
+
+========== VALIDATION RESULTS ==========
+Precision    : 0.8279
+Recall       : 0.5853
+mAP50        : 0.5646
+mAP50-95     : 0.3549
+
+Validation completed!
